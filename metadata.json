@@ -1,0 +1,6 @@
+{
+  "name": "FanVerse AI",
+  "description": "An AI-powered travel and fan companion for FIFA World Cup 2026 fans, featuring AI Chat, Stadium Explorer, Match Schedule, Smart Travel Planner, Nearby Hotels/Restaurants, Transportation Guide, and AI Fan Studio.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

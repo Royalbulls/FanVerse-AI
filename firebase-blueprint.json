@@ -1,0 +1,46 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Custom user profile for FIFA World Cup fans.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "favoriteTeam": { "type": "string" },
+        "language": { "type": "string" },
+        "savedStadiums": { "type": "array" },
+        "savedHotels": { "type": "array" }
+      },
+      "required": ["uid", "displayName", "favoriteTeam", "language"]
+    },
+    "Itinerary": {
+      "title": "Smart Fan Itinerary",
+      "description": "Smart 3-day travel itineraries constructed for the tournament matches.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "origin": { "type": "string" },
+        "destinationCity": { "type": "string" },
+        "startDate": { "type": "string" },
+        "endDate": { "type": "string" },
+        "favoriteTeam": { "type": "string" },
+        "stadium": { "type": "string" },
+        "activities": { "type": "array" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "origin", "destinationCity", "activities", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profile records containing preferences and saved lists."
+    },
+    "/itineraries/{itineraryId}": {
+      "schema": "Itinerary",
+      "description": "Saved AI itineraries per authenticated fan."
+    }
+  }
+}
